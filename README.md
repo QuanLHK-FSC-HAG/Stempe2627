@@ -1,17 +1,30 @@
-# Stempetition 2627 — Không gian quảng bá
+# STEMPETITION FPT School Hậu Giang
 
-Trang giới thiệu công khai cuộc thi STEMPETITION cấp trường năm học 2026–2027,
-Trường TH, THCS & THPT FPT Hậu Giang: chủ đề "Vibe Coding for Real-World Impact –
-Vibe cùng AI, Sáng tạo tương lai", 5 Challenge, cấu trúc 2 tiểu ban × 3 bảng,
-lộ trình thi, thang điểm 100, 21 giải cấp trường và danh sách 18 đội thi.
+Trang công khai **chỉ-đọc** của cuộc thi STEMPETITION 2026–2027 tại
+FPT School Hậu Giang, gồm 3 module quay quanh STEMPETITION:
 
-Nội dung cấp trường lấy từ Kế hoạch tổ chức cuộc thi STEMPETITION cấp trường
-2026–2027 (ver 2026_10_21) của Tổ Khoa học Tự nhiên. Trang không đăng email
-học sinh, không đưa dự toán/phân công nội bộ.
+- **Agenda** Vòng sơ loại Thứ Bảy 19/12/2026: Phòng 106 Công nghệ kỹ thuật
+  (13 đội, 08:00–11:30), Phòng 107 Nghiên cứu khoa học (5 đội, 08:00–09:15).
+- **Checklist** tổ chức chụp tĩnh 41 việc ngày 16/12/2026
+  (Vòng sơ loại 21 việc, Chung kết 16/01/2027 gồm 20 việc),
+  nguyên trạng gồm PIC, deadline, ghi chú và trạng thái.
+- **Quản lý cuộc thi**: kế hoạch, ban tổ chức, 18 đội thi kèm báo cáo/slide
+  mở tab mới, ban giám khảo và tiêu chí chấm; link Google Sheet/Drive gốc
+  giữ nguyên.
+
+Bản này không có chức năng sửa/lưu dữ liệu. Việc sửa checklist và lưu dữ
+liệu thật chỉ thực hiện trong không gian Muse; khi cần cập nhật bản công
+khai, chụp tĩnh lại checklist rồi xuất bản tĩnh mới và commit một lượt.
 
 ## Deploy Vercel
 
-- Import repo này lên Vercel.
-- Framework Preset: Other.
+- Domain: https://stempe2627.vercel.app/
+- Import repo này lên Vercel, Framework Preset: Other.
 - Build Command và Output Directory: để trống.
-- Deploy. `index.html` là file duy nhất của trang (ảnh đã nhúng sẵn).
+- Trang gồm `index.html` và thư mục `assets/` (ảnh nhận diện chính thức,
+  favicon logo STEMPETITION, ảnh chia sẻ `assets/og-stempetition.jpg`).
+- Title và ảnh đại diện khi gửi link: "STEMPETITION FPT School Hậu Giang",
+  `og:image` cố định tại
+  `https://stempe2627.vercel.app/assets/og-stempetition.jpg`.
+
+Designed by QuanLHK with AI
