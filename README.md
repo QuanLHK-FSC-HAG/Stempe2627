@@ -6,10 +6,13 @@ Quản lý cuộc thi) và tab Thống kê:
 
 - **Agenda** Vòng sơ loại Thứ Bảy 19/12/2026: Phòng 106 Công nghệ kỹ thuật
   (13 đội, 08:00–11:30), Phòng 107 Nghiên cứu khoa học (5 đội, 08:00–09:15).
-- **Checklist** tổ chức chụp tĩnh 20 việc Vòng sơ loại, cập nhật 17/12/2026:
-  bánh nước giao QuanLHK lead (đã liên hệ Văn phòng xong), DangPH thực hiện
-  tiếp nhận và nhờ giáo viên trong Tổ KHTN hỗ trợ theo note; thiết kế và in ấn
-  ấn phẩm đã ok, chuyển Xong. Nguyên trạng gồm PIC, deadline, ghi chú và
+- **Checklist** tổ chức chụp tĩnh 22 việc Vòng sơ loại, cập nhật 17/12/2026
+  (10/22 việc xong): bổ sung Làm kế hoạch ban đầu (QuanLHK, Xong theo ngày kế
+  hoạch) và Điều phối chung (QuanLHK, Đang làm); bánh nước giao QuanLHK lead
+  (đã liên hệ Văn phòng xong), DangPH thực hiện tiếp nhận và nhờ giáo viên
+  trong Tổ KHTN hỗ trợ theo note; thiết kế và in ấn ấn phẩm đã ok, chuyển Xong;
+  HuyLHN đã đi mail mượn phòng/thiết bị ok, việc Mượn phòng và thiết bị
+  chuyển Xong. Nguyên trạng gồm PIC, deadline, ghi chú và
   trạng thái. Chung kết cấp trường chỉ hiện ngày Thứ Bảy 16/01/2027;
   dữ liệu/checklist Chung kết vẫn lưu ẩn trong không gian Muse, không đưa vào
   bản công khai này.
